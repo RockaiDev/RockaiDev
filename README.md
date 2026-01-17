@@ -21,10 +21,6 @@
   At <b>Rockai Dev</b>, we don't just write code; we architect the future. Our mission is to bridge the gap between human imagination and AI potential.
 </p>
 
-<div align="center">
-  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/5eeea355389655.59822ff824b72.gif" width="600" alt="Tech Animation" />
-</div>
-
 #### 🚀 Why Rockai?
 - ⚡ **Lightning Fast Implementation**
 - 🧠 **Deep AI Expertise (LLMs, RAG, Vision)**
@@ -50,12 +46,10 @@ We build ecosystems that redefine industries.
 <br/>
 
 ### 📊 Vital Signs
-> [!IMPORTANT]
-> GitHub stats will appear below once the **rockaidev** account is live and has public activity!
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rockaidev&show_icons=true&theme=tokyonight&hide_border=false&title_color=00D1FF&icon_color=00D1FF" alt="Rockai Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rockaidev&layout=compact&theme=tokyonight&hide_border=false&title_color=00D1FF" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=rockaidev&show_icons=true&theme=tokyonight&hide_border=false&title_color=00D1FF&icon_color=00D1FF" alt="Rockai Stats" width="48%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rockaidev&layout=compact&theme=tokyonight&hide_border=false&title_color=00D1FF" alt="Top Languages" width="48%" />
 </div>
 
 ---
