@@ -48,8 +48,8 @@ We build ecosystems that redefine industries.
 ### 📊 Vital Signs
 
 <div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=rockaidev&show_icons=true&theme=tokyonight&hide_border=false&title_color=00D1FF&icon_color=00D1FF" alt="Rockai Stats" width="48%" />
   <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rockaidev&layout=compact&theme=tokyonight&hide_border=false&title_color=00D1FF" alt="Top Languages" width="48%" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=rockaidev&show_icons=true&theme=tokyonight&hide_border=false&title_color=00D1FF&icon_color=00D1FF" alt="Rockai Stats" width="48%" />
 </div>
 
 ---
